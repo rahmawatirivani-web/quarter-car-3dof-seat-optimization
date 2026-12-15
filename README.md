@@ -18,7 +18,7 @@ Proyek ini memodelkan sistem suspensi vertikal kendaraan menggunakan pendekatan 
 * **Validasi Numerik & Fisis:** Galat relatif gabungan di bawah **0,03%** ($\text{rtol} = 10^{-6}$, $N_t = 2.000$), sistem stabil asimtotik menuju titik kesetimbangan $(0,0)$, dan mendisipasikan **99,80%** energi tumbukan dalam 2 detik.
 
 ## Artikel & Dokumentasi Tambahan
-* **Artikel Penjelasan (Medium):** [https://medium.com/@username/judul-artikel-kamu](https://medium.com/@rahmawatirivani/pemodelan-dan-optimasi-dinamika-non-linier-quarter-car-3-dof-untuk-isolasi-kejutan-jok-penumpang-630ce12ff063)
+* **Artikel Penjelasan (Medium):** https://medium.com/@rahmawatirivani/pemodelan-dan-optimasi-dinamika-non-linier-quarter-car-3-dof-untuk-isolasi-kejutan-jok-penumpang-630ce12ff063
 ## Pustaka Python yang Digunakan
 * `numpy`
 * `scipy`
